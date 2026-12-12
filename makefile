@@ -1,7 +1,7 @@
 BUILD_DIR := build
 TARGET    := $(BUILD_DIR)/game/VoidGame
 
-.PHONY: all build run clean rebuild
+.PHONY: all build run clean rebuild log
 
 all: build
 
@@ -15,5 +15,7 @@ run: build
 
 clean:
 	@rm -rf $(BUILD_DIR) compile_commands.json
+log:
+	@bat engine.log
 
 rebuild: clean build

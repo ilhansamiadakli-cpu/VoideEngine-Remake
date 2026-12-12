@@ -1,13 +1,16 @@
 #include <void/Engine.hpp>
 #include <iostream>
-
-namespace void_engine {
+#include "TerminalGuard.hpp"
+#include <thread>
+namespace VoideEngine {
 
 Engine::Engine() = default;
 Engine::~Engine() = default;
 
 void Engine::run() {
-    std::cout << "VoidEngine hazir.\n";
+    TerminalGuard guard; // Raw mode + alternatif ekran burada açılır
+    std::cout << "Hello, World!" << std::endl;
+    std::this_thread::sleep_for(std::chrono::seconds(2));
 }
 
-} // namespace void_engine
+} // namespace VoideEngine

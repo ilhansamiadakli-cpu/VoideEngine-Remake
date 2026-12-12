@@ -1,6 +1,6 @@
 #pragma once
 
-namespace void_engine {
+namespace VoideEngine{
 
 class Engine {
 public:
@@ -10,4 +10,4 @@ public:
     void run();
 };
 
-} // namespace void_engine
+} // namespace VoideEngine

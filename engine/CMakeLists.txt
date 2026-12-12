@@ -1,5 +1,6 @@
 add_library(VoidEngine STATIC
     src/core/Engine.cpp
+    src/core/TerminalGuard_posix.cpp
 )
 
 target_include_directories(VoidEngine

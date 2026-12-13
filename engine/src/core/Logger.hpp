@@ -5,7 +5,7 @@ namespace VoideEngine {
 
 enum class LogTarget {
     None,
-    Console, // std::cerr kullanır (stdout render'ına karışmaz)
+    Console,
     File,
     Both
 };

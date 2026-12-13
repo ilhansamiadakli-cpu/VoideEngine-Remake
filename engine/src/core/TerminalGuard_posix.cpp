@@ -37,7 +37,7 @@ void TerminalGuard::alternativeScreen_ON() {
 void TerminalGuard ::alternativeScreen_OFF() {
   std::cout << "\033[?1049l" << std::flush;
 }
-// İmleci gizle/göster (\033[?25l / \033[?25h)
+
 void TerminalGuard ::showCursor_ON() {
   std ::cout << "\033[?25h" << std ::flush;
 }
